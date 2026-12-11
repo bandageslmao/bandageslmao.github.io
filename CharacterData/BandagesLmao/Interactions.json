@@ -1,3 +1,4 @@
 [
-    {"RepRequired":0,"Response":"guatergame","id":1}
+    {"RepRequired":0,"Say":"guatergame","Response1":"yes yes i love!","Response2":"im not answering that"},
+    {"RepRequired":0,"Say":"spongebob","Response1":"okay"}
 ]
